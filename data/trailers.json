@@ -1,7 +1,35 @@
 {
-  "updated": "2026-11-29T21:00:19.138Z",
+  "updated": "2026-12-01T03:18:39.433Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "Jgunk8Gyw8I",
+      "title": "The Eminence in Shadow: Lost Echoes - Official Teaser Trailer (2027)",
+      "name": "The Eminence in Shadow: Lost Echoes",
+      "published": "2026-12-01T00:59:10+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "CEtSYZC37Eg",
+      "title": "Artificial Teaser - What Could Go Wrong? (2026)",
+      "name": "Artificial",
+      "published": "2026-11-30T20:03:15+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "1DdnJfC7Tp4",
+      "title": "NUTCRACKER: The Motion Picture (1986) | Official Trailer | Amazon MGM",
+      "name": "NUTCRACKER: The Motion Picture",
+      "published": "2026-11-30T19:02:08+00:00",
+      "channel": "Amazon MGM Studios"
+    },
+    {
+      "id": "dszTk9fUmYA",
+      "title": "Star Wars: Starfighter Teaser Trailer (2027)",
+      "name": "Star Wars: Starfighter",
+      "published": "2026-11-30T17:44:07+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
     {
       "id": "TbG1i13rR-Q",
       "title": "The Mark - Official Trailer (2027) Jessica Alba, Tom Hopper, Rena Owen",
@@ -99,34 +127,6 @@
       "name": "Ji-young said it best! Don’t miss the #KPopTheDebut",
       "published": "2026-11-23T00:42:34+00:00",
       "channel": "Paramount Pictures"
-    },
-    {
-      "id": "mSZCTpw_HYc",
-      "title": "An unforgettable way to see your own trailer debut! 🥹 #KPopTheDebut",
-      "name": "An unforgettable way to see your own",
-      "published": "2026-11-23T00:31:01+00:00",
-      "channel": "Paramount Pictures"
-    },
-    {
-      "id": "XwTEMSMFj7c",
-      "title": "Trust us, you don’t want to miss this trailer tomorrow. 👀 #KPopTheDebut",
-      "name": "Trust us, you don’t want to miss this",
-      "published": "2026-11-23T00:27:41+00:00",
-      "channel": "Paramount Pictures"
-    },
-    {
-      "id": "0CavCJScDmo",
-      "title": "Frostbite Trailer #1 (2026)",
-      "name": "Frostbite",
-      "published": "2026-11-19T22:41:49+00:00",
-      "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "v2qvujQ-fRg",
-      "title": "Killing Castro - Official Trailer (2026) Al Pacino, Xolo Maridueña",
-      "name": "Killing Castro",
-      "published": "2026-11-19T22:07:48+00:00",
-      "channel": "IGN Movie Trailers"
     }
   ]
 }
