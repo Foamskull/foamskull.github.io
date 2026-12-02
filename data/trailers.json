@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-01T03:18:39.433Z",
+  "updated": "2026-12-02T11:24:22.665Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "EzwISPXL0AQ",
+      "title": "Games We Play Trailer #1 (2026)",
+      "name": "Games We Play",
+      "published": "2026-12-01T19:27:05+00:00",
+      "channel": "Rotten Tomatoes Indie"
+    },
+    {
+      "id": "Ma-tyVyq5uQ",
+      "title": "Voltron Teaser Trailer (2027)",
+      "name": "Voltron",
+      "published": "2026-12-01T15:31:22+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "1BMRuNyx6FQ",
+      "title": "The Take Teaser Trailer (2027)",
+      "name": "The Take",
+      "published": "2026-12-01T14:41:24+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
     {
       "id": "Jgunk8Gyw8I",
       "title": "The Eminence in Shadow: Lost Echoes - Official Teaser Trailer (2027)",
@@ -80,25 +101,11 @@
       "channel": "IGN Movie Trailers"
     },
     {
-      "id": "fefFbhWtk3M",
-      "title": "The Trust Trailer #1 (2026)",
-      "name": "The Trust",
-      "published": "2026-11-23T23:35:15+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
       "id": "GsXHXecHHq8",
       "title": "Mr. Irrelevant - Official Trailer #2 (2026) David Corenswet, Michael Shannon, Isabel May",
       "name": "Mr. Irrelevant",
       "published": "2026-11-23T19:50:00+00:00",
       "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "k8AMpp3J3j0",
-      "title": "THE FRENCH LIEUTENANT'S WOMAN (1981) | Official Trailer | Amazon MGM",
-      "name": "THE FRENCH LIEUTENANT'S WOMAN",
-      "published": "2026-11-23T19:30:02+00:00",
-      "channel": "Amazon MGM Studios"
     },
     {
       "id": "YTsIvbMFi2k",
@@ -119,13 +126,6 @@
       "title": "Let your voice be heard. Watch the Official Trailer for #KPopTheDebut - only in theatres February 26",
       "name": "Let your voice be heard. Watch the",
       "published": "2026-11-23T14:00:21+00:00",
-      "channel": "Paramount Pictures"
-    },
-    {
-      "id": "fFLln6tyjbA",
-      "title": "Ji-young said it best! Don’t miss the #KPopTheDebut trailer TOMORROW!",
-      "name": "Ji-young said it best! Don’t miss the #KPopTheDebut",
-      "published": "2026-11-23T00:42:34+00:00",
       "channel": "Paramount Pictures"
     }
   ]
