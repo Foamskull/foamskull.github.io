@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-04T21:15:52.724Z",
+  "updated": "2026-12-05T20:58:42.098Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "vhpasS8LCKI",
+      "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+      "name": "Spider-Man: Beyond the Spider-Verse",
+      "published": "2026-12-05T00:00:39+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "c9R0E2ZN2sw",
       "title": "Ben'Imana Trailer #1 (2027)",
@@ -120,13 +127,6 @@
       "name": "Wife and Dog",
       "published": "2026-12-02T15:32:32+00:00",
       "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "EzwISPXL0AQ",
-      "title": "Games We Play Trailer #1 (2026)",
-      "name": "Games We Play",
-      "published": "2026-12-01T19:27:05+00:00",
-      "channel": "Rotten Tomatoes Indie"
     }
   ]
 }
