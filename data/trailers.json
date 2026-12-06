@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-05T20:58:42.098Z",
+  "updated": "2026-12-06T20:59:15.210Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "E4i_eiJ1UoU",
+      "title": "Vought Rising - Official Trailer",
+      "name": "Vought Rising",
+      "published": "2026-12-06T15:20:43+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "vhpasS8LCKI",
       "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
@@ -92,13 +99,6 @@
       "name": "River",
       "published": "2026-12-03T16:28:38+00:00",
       "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "qb2ngsLuFd8",
-      "title": "Marvel’s Iron Man | Official Reveal Trailer",
-      "name": "Marvel’s Iron Man",
-      "published": "2026-12-03T16:00:13+00:00",
-      "channel": "Marvel"
     },
     {
       "id": "H-vwrx9PfFk",
