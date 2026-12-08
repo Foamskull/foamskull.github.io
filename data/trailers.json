@@ -1,20 +1,62 @@
 {
-  "updated": "2026-12-08T02:40:28.411Z",
+  "updated": "2026-12-08T23:49:42.811Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "lgSb9cmLB20",
+      "title": "Fallout Shelter: The Experiment - Official Trailer (2027)",
+      "name": "Fallout Shelter: The Experiment",
+      "published": "2026-12-08T22:41:36+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "N9AYHFIb53c",
+      "title": "Sonic the Hedgehog 4 - Official 'Trailer Tomorrow' Teaser (2027) Lee Majdoub, Nick Offerman",
+      "name": "Sonic the Hedgehog 4",
+      "published": "2026-12-08T21:20:55+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "aIbCZRxWzh8",
+      "title": "The Spiral Trailer #1 (2026)",
+      "name": "The Spiral",
+      "published": "2026-12-08T21:15:47+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "9Cw2CDgLW0k",
+      "title": "Avengers: Doomsday Teaser - In Theaters December 18",
+      "name": "Avengers: Doomsday",
+      "published": "2026-12-08T19:14:44+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "CVxuMYuRXzQ",
+      "title": "Painter Trailer #1 (2027)",
+      "name": "Painter",
+      "published": "2026-12-08T17:42:35+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "wIAKhdqclIo",
+      "title": "Godzilla x Kong: Supernova Teaser Trailer (2027)",
+      "name": "Godzilla x Kong: Supernova",
+      "published": "2026-12-08T17:22:37+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "EG66KtIK-qU",
+      "title": "Lords of War - Official Trailer (2027) Nicholas Cage, Bill Skarsgård, Laura Harrier",
+      "name": "Lords of War",
+      "published": "2026-12-08T17:00:42+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "caE7_M5LcS8",
       "title": "UNTAMED HEART (1993) | Official Trailer | Amazon MGM",
       "name": "UNTAMED HEART",
       "published": "2026-12-07T19:00:14+00:00",
       "channel": "Amazon MGM Studios"
-    },
-    {
-      "id": "HerfG_h0FzE",
-      "title": "Godzilla x Kong: Supernova Teaser (2027)",
-      "name": "Godzilla x Kong: Supernova",
-      "published": "2026-12-07T18:46:34+00:00",
-      "channel": "Rotten Tomatoes Trailers"
     },
     {
       "id": "L5IJE1OuJxM",
@@ -53,7 +95,7 @@
     },
     {
       "id": "E4i_eiJ1UoU",
-      "title": "Vought Rising - Official Trailer",
+      "title": "Vought Rising - Official Trailer (2027) Jensen Ackles, Aya Cash",
       "name": "Vought Rising",
       "published": "2026-12-06T15:20:43+00:00",
       "channel": "IGN Movie Trailers"
@@ -64,55 +106,6 @@
       "name": "Ben'Imana",
       "published": "2026-12-04T20:31:01+00:00",
       "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "Zbsk9cROa4o",
-      "title": "You've been warned. #PanicCarefullyWatch the teaser trailer now.",
-      "name": "You've been warned. #PanicCarefullyWatch the",
-      "published": "2026-12-04T20:20:36+00:00",
-      "channel": "Warner Bros."
-    },
-    {
-      "id": "GewubUtvoKk",
-      "title": "Don’t panic. #PanicCarefully. Watch the teaser trailer now.",
-      "name": "Don’t panic. #PanicCarefully. Watch the",
-      "published": "2026-12-04T20:15:25+00:00",
-      "channel": "Warner Bros."
-    },
-    {
-      "id": "zuqCotDWLGs",
-      "title": "What about that message? #PanicCarefullyWatch the teaser trailer now.",
-      "name": "What about that message? #PanicCarefullyWatch the",
-      "published": "2026-12-04T20:10:01+00:00",
-      "channel": "Warner Bros."
-    },
-    {
-      "id": "G69CTw5Jhgs",
-      "title": "The system was always for them. Until now. #PanicCarefullyWatch the teaser trailer now.",
-      "name": "The system was always for them. Until now. #PanicCarefullyWatch the",
-      "published": "2026-12-04T20:05:24+00:00",
-      "channel": "Warner Bros."
-    },
-    {
-      "id": "AQS0mPlPqWE",
-      "title": "The world has lost its mind. #PanicCarefullyWatch the teaser trailer now.",
-      "name": "The world has lost its mind. #PanicCarefullyWatch the",
-      "published": "2026-12-04T20:00:34+00:00",
-      "channel": "Warner Bros."
-    },
-    {
-      "id": "IOMIFy8jdao",
-      "title": "Giant Ojosama - Official Trailer (2027)",
-      "name": "Giant Ojosama",
-      "published": "2026-12-04T19:26:14+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "RG9cIUyfajc",
-      "title": "Panic Carefully - Official Teaser Trailer (2027) Julia Roberts, Brian Tyree Henry, Elizabeth Olsen",
-      "name": "Panic Carefully",
-      "published": "2026-12-04T16:40:21+00:00",
-      "channel": "IGN Movie Trailers"
     },
     {
       "id": "UtnebcCbdzs",
@@ -127,6 +120,13 @@
       "name": "Everytime",
       "published": "2026-12-03T19:10:14+00:00",
       "channel": "Rotten Tomatoes Indie"
+    },
+    {
+      "id": "sWg6HI-6DF0",
+      "title": "Visitation (2027) Official Trailer - Olivia Cooke, Alfie Allen, Hannah Brady.",
+      "name": "Visitation",
+      "published": "2026-12-02T17:00:06+00:00",
+      "channel": "Lionsgate Movies"
     }
   ]
 }
