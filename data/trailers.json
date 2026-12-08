@@ -1,19 +1,61 @@
 {
-  "updated": "2026-12-06T20:59:15.210Z",
+  "updated": "2026-12-08T02:40:28.411Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "caE7_M5LcS8",
+      "title": "UNTAMED HEART (1993) | Official Trailer | Amazon MGM",
+      "name": "UNTAMED HEART",
+      "published": "2026-12-07T19:00:14+00:00",
+      "channel": "Amazon MGM Studios"
+    },
+    {
+      "id": "HerfG_h0FzE",
+      "title": "Godzilla x Kong: Supernova Teaser (2027)",
+      "name": "Godzilla x Kong: Supernova",
+      "published": "2026-12-07T18:46:34+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "L5IJE1OuJxM",
+      "title": "The Simpsons vs. The Future: The Movie - Official Teaser Trailer (2027)",
+      "name": "The Simpsons vs. The Future: The Movie",
+      "published": "2026-12-07T17:47:19+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "oY0enudBnTs",
+      "title": "Sing: Holiday Dance-Off TRAILER 🎤 Netflix Family",
+      "name": "Sing: Holiday Dance-Off",
+      "published": "2026-12-07T16:30:03+00:00",
+      "channel": "Illumination"
+    },
+    {
+      "id": "yGFNWz8CWO0",
+      "title": "Road House 2 - Official Teaser Trailer (2027) Jake Gyllenhaal, Dave Bautista, Leila George",
+      "name": "Road House 2",
+      "published": "2026-12-07T16:21:53+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "dHP_SOhVazc",
+      "title": "NEW TRAILER for 'Spider-Man: Beyond the Spider-Verse' (2027)",
+      "name": "for 'Spider-Man: Beyond the Spider-Verse'",
+      "published": "2026-12-07T14:26:18+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "aP4XFvfiUT4",
+      "title": "Spider-Man: Beyond the Spider-Verse Trailer #1 (2027)",
+      "name": "Spider-Man: Beyond the Spider-Verse",
+      "published": "2026-12-07T13:05:34+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
     {
       "id": "E4i_eiJ1UoU",
       "title": "Vought Rising - Official Trailer",
       "name": "Vought Rising",
       "published": "2026-12-06T15:20:43+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "vhpasS8LCKI",
-      "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
-      "name": "Spider-Man: Beyond the Spider-Verse",
-      "published": "2026-12-05T00:00:39+00:00",
       "channel": "IGN Movie Trailers"
     },
     {
@@ -73,13 +115,6 @@
       "channel": "IGN Movie Trailers"
     },
     {
-      "id": "V_21yTQBqSY",
-      "title": "Marvel’s Wolverine | Game Update (Dec 2026) Trailer",
-      "name": "Marvel’s Wolverine | Game Update (Dec 2026)",
-      "published": "2026-12-04T16:00:02+00:00",
-      "channel": "Marvel"
-    },
-    {
       "id": "UtnebcCbdzs",
       "title": "Coward Trailer #2 (2026)",
       "name": "Coward",
@@ -92,41 +127,6 @@
       "name": "Everytime",
       "published": "2026-12-03T19:10:14+00:00",
       "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "x5yyJKLJdA0",
-      "title": "River Trailer #2 (2027)",
-      "name": "River",
-      "published": "2026-12-03T16:28:38+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "H-vwrx9PfFk",
-      "title": "Visitation Trailer #1 (2027)",
-      "name": "Visitation",
-      "published": "2026-12-02T21:40:16+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "24Jl28jjfeM",
-      "title": "The Chosen Crucifixion | Official Trailer",
-      "name": "The Chosen Crucifixion",
-      "published": "2026-12-02T16:00:18+00:00",
-      "channel": "Amazon MGM Studios"
-    },
-    {
-      "id": "iJpIAzIOjmI",
-      "title": "Godzilla Minus Zero/Minus Color Trailer #1 (2026)",
-      "name": "Godzilla Minus Zero/Minus Color",
-      "published": "2026-12-02T15:58:52+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "Q59KhQqKRqU",
-      "title": "Wife and Dog Trailer #1 (2027)",
-      "name": "Wife and Dog",
-      "published": "2026-12-02T15:32:32+00:00",
-      "channel": "Rotten Tomatoes Trailers"
     }
   ]
 }
