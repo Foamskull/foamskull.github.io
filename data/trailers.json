@@ -1,19 +1,96 @@
 {
-  "updated": "2026-12-08T23:49:42.811Z",
+  "updated": "2026-12-10T03:47:52.087Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "VzNUlEU1w0k",
+      "title": "Ghost of Tsushima Legends - Official Anime Trailer (2028)",
+      "name": "Ghost of Tsushima Legends",
+      "published": "2026-12-09T23:44:55+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "V8_rbJq22kw",
+      "title": "Criminal - Official Trailer (2027) Charlie Hunnam, Adria Arjona, Emilia Clarke",
+      "name": "Criminal",
+      "published": "2026-12-09T21:51:25+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "mhbaYbG9gXc",
+      "title": "Light Pillar Trailer #1 (2027)",
+      "name": "Light Pillar",
+      "published": "2026-12-09T21:41:31+00:00",
+      "channel": "Rotten Tomatoes Indie"
+    },
+    {
+      "id": "0yWzF3vjaVI",
+      "title": "Go watch the #SonicMovie4 trailer. We’ll wait…",
+      "name": "Go watch the #SonicMovie4",
+      "published": "2026-12-09T21:22:37+00:00",
+      "channel": "Paramount Pictures"
+    },
+    {
+      "id": "Jc0yoz4kSXU",
+      "title": "The Apothecary Diaries: The Late Lady’s Treasure - Official Trailer (2027)",
+      "name": "The Apothecary Diaries: The Late Lady’s Treasure",
+      "published": "2026-12-09T20:24:06+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "fFlh_wYj9-E",
+      "title": "Spaceballs: The New One | Teaser Trailer Announce",
+      "name": "Spaceballs: The New One",
+      "published": "2026-12-09T18:57:22+00:00",
+      "channel": "Amazon MGM Studios"
+    },
+    {
+      "id": "iN69rF9XyDQ",
+      "title": "Shame And Money Trailer #1 (2026)",
+      "name": "Shame And Money",
+      "published": "2026-12-09T18:23:03+00:00",
+      "channel": "Rotten Tomatoes Indie"
+    },
+    {
+      "id": "0E_DaDnEBv0",
+      "title": "Puzzling Teaser (Pixar Artist Short)",
+      "name": "Puzzling",
+      "published": "2026-12-09T17:53:42+00:00",
+      "channel": "Pixar"
+    },
+    {
+      "id": "qcssk0oksso",
+      "title": "Not Alone - Official Trailer (2027) Timothée Chalamet, Selena Gomez, Diane Morgan",
+      "name": "Not Alone",
+      "published": "2026-12-09T16:58:48+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "7kyKxP1G46I",
+      "title": "You Deserve Each Other Trailer #1 (2027)",
+      "name": "You Deserve Each Other",
+      "published": "2026-12-09T15:41:43+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "DKs7zVVoqec",
+      "title": "Slayground Trailer #1 (2027)",
+      "name": "Slayground",
+      "published": "2026-12-09T15:32:54+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "b779z69Dymk",
+      "title": "Sonic the Hedgehog 4 - Official Trailer (2027) Jim Carrey, Ben Schwartz, Keanu Reeves",
+      "name": "Sonic the Hedgehog 4",
+      "published": "2026-12-09T14:20:58+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "lgSb9cmLB20",
       "title": "Fallout Shelter: The Experiment - Official Trailer (2027)",
       "name": "Fallout Shelter: The Experiment",
       "published": "2026-12-08T22:41:36+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "N9AYHFIb53c",
-      "title": "Sonic the Hedgehog 4 - Official 'Trailer Tomorrow' Teaser (2027) Lee Majdoub, Nick Offerman",
-      "name": "Sonic the Hedgehog 4",
-      "published": "2026-12-08T21:20:55+00:00",
       "channel": "IGN Movie Trailers"
     },
     {
@@ -50,83 +127,6 @@
       "name": "Lords of War",
       "published": "2026-12-08T17:00:42+00:00",
       "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "caE7_M5LcS8",
-      "title": "UNTAMED HEART (1993) | Official Trailer | Amazon MGM",
-      "name": "UNTAMED HEART",
-      "published": "2026-12-07T19:00:14+00:00",
-      "channel": "Amazon MGM Studios"
-    },
-    {
-      "id": "L5IJE1OuJxM",
-      "title": "The Simpsons vs. The Future: The Movie - Official Teaser Trailer (2027)",
-      "name": "The Simpsons vs. The Future: The Movie",
-      "published": "2026-12-07T17:47:19+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "oY0enudBnTs",
-      "title": "Sing: Holiday Dance-Off TRAILER 🎤 Netflix Family",
-      "name": "Sing: Holiday Dance-Off",
-      "published": "2026-12-07T16:30:03+00:00",
-      "channel": "Illumination"
-    },
-    {
-      "id": "yGFNWz8CWO0",
-      "title": "Road House 2 - Official Teaser Trailer (2027) Jake Gyllenhaal, Dave Bautista, Leila George",
-      "name": "Road House 2",
-      "published": "2026-12-07T16:21:53+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "dHP_SOhVazc",
-      "title": "NEW TRAILER for 'Spider-Man: Beyond the Spider-Verse' (2027)",
-      "name": "for 'Spider-Man: Beyond the Spider-Verse'",
-      "published": "2026-12-07T14:26:18+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "aP4XFvfiUT4",
-      "title": "Spider-Man: Beyond the Spider-Verse Trailer #1 (2027)",
-      "name": "Spider-Man: Beyond the Spider-Verse",
-      "published": "2026-12-07T13:05:34+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "E4i_eiJ1UoU",
-      "title": "Vought Rising - Official Trailer (2027) Jensen Ackles, Aya Cash",
-      "name": "Vought Rising",
-      "published": "2026-12-06T15:20:43+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "c9R0E2ZN2sw",
-      "title": "Ben'Imana Trailer #1 (2027)",
-      "name": "Ben'Imana",
-      "published": "2026-12-04T20:31:01+00:00",
-      "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "UtnebcCbdzs",
-      "title": "Coward Trailer #2 (2026)",
-      "name": "Coward",
-      "published": "2026-12-03T19:18:42+00:00",
-      "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "ssmyym_fZAg",
-      "title": "Everytime Trailer #1 (2027)",
-      "name": "Everytime",
-      "published": "2026-12-03T19:10:14+00:00",
-      "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "sWg6HI-6DF0",
-      "title": "Visitation (2027) Official Trailer - Olivia Cooke, Alfie Allen, Hannah Brady.",
-      "name": "Visitation",
-      "published": "2026-12-02T17:00:06+00:00",
-      "channel": "Lionsgate Movies"
     }
   ]
 }
