@@ -1,7 +1,56 @@
 {
-  "updated": "2026-12-10T03:47:52.087Z",
+  "updated": "2026-12-11T06:15:14.783Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "HzaojDccRUE",
+      "title": "Love & War - Official Overseas Trailer (2027) Ranbir Kapoo, Vicky Kaushal, Alia Bhatt",
+      "name": "Love & War",
+      "published": "2026-12-10T19:42:20+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "fKBltB_Erzw",
+      "title": "Bloodaxe - Official Trailer (2027) Xavier Molyneux, Jessica Madsen",
+      "name": "Bloodaxe",
+      "published": "2026-12-10T18:32:39+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "Or67BFbhgHg",
+      "title": "Lucy Schulman Trailer #1 (2026)",
+      "name": "Lucy Schulman",
+      "published": "2026-12-10T18:24:40+00:00",
+      "channel": "Rotten Tomatoes Indie"
+    },
+    {
+      "id": "9-ArwdZxzO0",
+      "title": "Look alive, Sonic fans! Watch the new #SonicMovie4 trailer now. Only in theatres March 19, 2027.",
+      "name": "Look alive, Sonic fans! Watch the new #SonicMovie4",
+      "published": "2026-12-10T16:57:54+00:00",
+      "channel": "Paramount Pictures"
+    },
+    {
+      "id": "w2650GIGkbQ",
+      "title": "Fight for '84 Teaser Trailer (2027)",
+      "name": "Fight for '84",
+      "published": "2026-12-10T16:43:13+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "enhojAm5hU4",
+      "title": "How To Train Your Dragon 2 - Official Trailer (2027) Mason Thames, Gerard Butler, Cate Blanchett",
+      "name": "How To Train Your Dragon 2",
+      "published": "2026-12-10T16:42:22+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "VaZq3ZvlYuQ",
+      "title": "The Land of Nod - Official Teaser Trailer",
+      "name": "The Land of Nod",
+      "published": "2026-12-10T14:46:38+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "VzNUlEU1w0k",
       "title": "Ghost of Tsushima Legends - Official Anime Trailer (2028)",
@@ -78,55 +127,6 @@
       "name": "Slayground",
       "published": "2026-12-09T15:32:54+00:00",
       "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "b779z69Dymk",
-      "title": "Sonic the Hedgehog 4 - Official Trailer (2027) Jim Carrey, Ben Schwartz, Keanu Reeves",
-      "name": "Sonic the Hedgehog 4",
-      "published": "2026-12-09T14:20:58+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "lgSb9cmLB20",
-      "title": "Fallout Shelter: The Experiment - Official Trailer (2027)",
-      "name": "Fallout Shelter: The Experiment",
-      "published": "2026-12-08T22:41:36+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "aIbCZRxWzh8",
-      "title": "The Spiral Trailer #1 (2026)",
-      "name": "The Spiral",
-      "published": "2026-12-08T21:15:47+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "9Cw2CDgLW0k",
-      "title": "Avengers: Doomsday Teaser - In Theaters December 18",
-      "name": "Avengers: Doomsday",
-      "published": "2026-12-08T19:14:44+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "CVxuMYuRXzQ",
-      "title": "Painter Trailer #1 (2027)",
-      "name": "Painter",
-      "published": "2026-12-08T17:42:35+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "wIAKhdqclIo",
-      "title": "Godzilla x Kong: Supernova Teaser Trailer (2027)",
-      "name": "Godzilla x Kong: Supernova",
-      "published": "2026-12-08T17:22:37+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "EG66KtIK-qU",
-      "title": "Lords of War - Official Trailer (2027) Nicholas Cage, Bill Skarsgård, Laura Harrier",
-      "name": "Lords of War",
-      "published": "2026-12-08T17:00:42+00:00",
-      "channel": "IGN Movie Trailers"
     }
   ]
 }
