@@ -1,13 +1,48 @@
 {
-  "updated": "2026-12-14T04:01:43.002Z",
+  "updated": "2026-12-15T10:22:55.634Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
     {
-      "id": "PGLkMV1Wz24",
-      "title": "Wishful Thinking - Official Trailer (2027) Lewis Pullman, Maya Hawke, Kate Berlant, Jake Shane",
-      "name": "Wishful Thinking",
-      "published": "2026-12-12T17:35:52+00:00",
+      "id": "SAhwKKe6M98",
+      "title": "The Watcher Trailer #1 (2026)",
+      "name": "The Watcher",
+      "published": "2026-12-15T00:23:15+00:00",
+      "channel": "Rotten Tomatoes Indie"
+    },
+    {
+      "id": "Yq1QnVJ2j8U",
+      "title": "The Prestige 20th Anniversary Re-Release Trailer (2027)",
+      "name": "The Prestige 20th Anniversary",
+      "published": "2026-12-14T22:49:14+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "5az-H5MsC9I",
+      "title": "Witch on the Holy Night - Official English Dub Trailer (2027)",
+      "name": "Witch on the Holy Night",
+      "published": "2026-12-14T21:54:23+00:00",
       "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "ed4-AofTUR0",
+      "title": "The Lord of the Rings: The Hunt for Gollum - Teaser Trailer",
+      "name": "The Lord of the Rings: The Hunt for Gollum",
+      "published": "2026-12-14T18:25:25+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "-sQD8nSLzCA",
+      "title": "Not Alone | Official Trailer",
+      "name": "Not Alone",
+      "published": "2026-12-14T17:42:13+00:00",
+      "channel": "Illumination"
+    },
+    {
+      "id": "IsdgGl1dTyY",
+      "title": "Wishful Thinking Trailer #1 (2027)",
+      "name": "Wishful Thinking",
+      "published": "2026-12-14T15:28:21+00:00",
+      "channel": "Rotten Tomatoes Trailers"
     },
     {
       "id": "qLAKmsEdNTw",
@@ -92,41 +127,6 @@
       "name": "Ghost of Tsushima Legends",
       "published": "2026-12-09T23:44:55+00:00",
       "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "V8_rbJq22kw",
-      "title": "Criminal - Official Trailer (2027) Charlie Hunnam, Adria Arjona, Emilia Clarke",
-      "name": "Criminal",
-      "published": "2026-12-09T21:51:25+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "mhbaYbG9gXc",
-      "title": "Light Pillar Trailer #1 (2027)",
-      "name": "Light Pillar",
-      "published": "2026-12-09T21:41:31+00:00",
-      "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "0yWzF3vjaVI",
-      "title": "Go watch the #SonicMovie4 trailer. We’ll wait…",
-      "name": "Go watch the #SonicMovie4",
-      "published": "2026-12-09T21:22:37+00:00",
-      "channel": "Paramount Pictures"
-    },
-    {
-      "id": "Jc0yoz4kSXU",
-      "title": "The Apothecary Diaries: The Late Lady’s Treasure - Official Trailer (2027)",
-      "name": "The Apothecary Diaries: The Late Lady’s Treasure",
-      "published": "2026-12-09T20:24:06+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "fFlh_wYj9-E",
-      "title": "Spaceballs: The New One | Teaser Trailer Announce",
-      "name": "Spaceballs: The New One",
-      "published": "2026-12-09T18:57:22+00:00",
-      "channel": "Amazon MGM Studios"
     }
   ]
 }
