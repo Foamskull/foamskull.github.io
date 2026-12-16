@@ -1,7 +1,70 @@
 {
-  "updated": "2026-12-15T10:22:55.634Z",
+  "updated": "2026-12-16T06:10:48.396Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "BEKopVzEijU",
+      "title": "Chiikawa the Movie: The Secret of Mermaid Island Teaser Trailer (2027)",
+      "name": "Chiikawa the Movie: The Secret of Mermaid Island",
+      "published": "2026-12-15T23:48:52+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "ToFigwcDM1U",
+      "title": "Run Amok Trailer #1 (2027)",
+      "name": "Run Amok",
+      "published": "2026-12-15T22:56:31+00:00",
+      "channel": "Rotten Tomatoes Indie"
+    },
+    {
+      "id": "hq5Naqz35dY",
+      "title": "The Young People - Official Teaser Trailer",
+      "name": "The Young People",
+      "published": "2026-12-15T18:32:34+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "bajz9GBpLYc",
+      "title": "Karōshi Trailer #2 (2027)",
+      "name": "Karōshi",
+      "published": "2026-12-15T17:34:27+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "Loe1t_BwObc",
+      "title": "Clerks III (2022) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
+      "name": "Clerks III",
+      "published": "2026-12-15T17:00:04+00:00",
+      "channel": "Lionsgate Movies"
+    },
+    {
+      "id": "Z7kPfMIKknA",
+      "title": "Clerks II (2006) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
+      "name": "Clerks II",
+      "published": "2026-12-15T17:00:03+00:00",
+      "channel": "Lionsgate Movies"
+    },
+    {
+      "id": "O7aWeF-lLzQ",
+      "title": "Clown (2014) Official Trailer - Eli Roth, Laura Allen, Christian Distefano",
+      "name": "Clown",
+      "published": "2026-12-15T17:00:02+00:00",
+      "channel": "Lionsgate Movies"
+    },
+    {
+      "id": "moFRIy468zs",
+      "title": "Narnia: The Magician's Nephew Trailer #2 (2027)",
+      "name": "Narnia: The Magician's Nephew",
+      "published": "2026-12-15T14:43:22+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "DzH1lXSsA8Q",
+      "title": "Rogue Trooper - Exclusive Teaser Trailer (2027) Aneurin Barnard, Hayley Atwell",
+      "name": "Rogue Trooper",
+      "published": "2026-12-15T14:00:36+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "SAhwKKe6M98",
       "title": "The Watcher Trailer #1 (2026)",
@@ -64,69 +127,6 @@
       "name": "Let Love In",
       "published": "2026-12-11T21:40:55+00:00",
       "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "UPE3DQ981oU",
-      "title": "Witch on the Holy Night Dub Trailer (2027)",
-      "name": "Witch on the Holy Night Dub",
-      "published": "2026-12-11T20:09:42+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "HzaojDccRUE",
-      "title": "Love & War - Official Overseas Trailer (2027) Ranbir Kapoo, Vicky Kaushal, Alia Bhatt",
-      "name": "Love & War",
-      "published": "2026-12-10T19:42:20+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "fKBltB_Erzw",
-      "title": "Bloodaxe - Official Trailer (2027) Xavier Molyneux, Jessica Madsen",
-      "name": "Bloodaxe",
-      "published": "2026-12-10T18:32:39+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "Or67BFbhgHg",
-      "title": "Lucy Schulman Trailer #1 (2026)",
-      "name": "Lucy Schulman",
-      "published": "2026-12-10T18:24:40+00:00",
-      "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "9-ArwdZxzO0",
-      "title": "Look alive, Sonic fans! Watch the new #SonicMovie4 trailer now. Only in theatres March 19, 2027.",
-      "name": "Look alive, Sonic fans! Watch the new #SonicMovie4",
-      "published": "2026-12-10T16:57:54+00:00",
-      "channel": "Paramount Pictures"
-    },
-    {
-      "id": "w2650GIGkbQ",
-      "title": "Fight for '84 Teaser Trailer (2027)",
-      "name": "Fight for '84",
-      "published": "2026-12-10T16:43:13+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "enhojAm5hU4",
-      "title": "How To Train Your Dragon 2 - Official Trailer (2027) Mason Thames, Gerard Butler, Cate Blanchett",
-      "name": "How To Train Your Dragon 2",
-      "published": "2026-12-10T16:42:22+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "VaZq3ZvlYuQ",
-      "title": "The Land of Nod - Official Teaser Trailer",
-      "name": "The Land of Nod",
-      "published": "2026-12-10T14:46:38+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "VzNUlEU1w0k",
-      "title": "Ghost of Tsushima Legends - Official Anime Trailer (2028)",
-      "name": "Ghost of Tsushima Legends",
-      "published": "2026-12-09T23:44:55+00:00",
-      "channel": "IGN Movie Trailers"
     }
   ]
 }
