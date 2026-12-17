@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-16T21:26:48.109Z",
+  "updated": "2026-12-17T18:07:28.929Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "uQguvJaG1B8",
+      "title": "Jumanji: Open World Final Trailer (2026)",
+      "name": "Jumanji: Open World",
+      "published": "2026-12-17T18:02:26+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "kzzX7XtCIjA",
+      "title": "Play House Trailer #1 (2027)",
+      "name": "Play House",
+      "published": "2026-12-17T16:59:04+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "6rW1h0DgR6s",
+      "title": "Tangles Exclusive Trailer (2027)",
+      "name": "Tangles",
+      "published": "2026-12-17T15:00:05+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "CIvp3s-a5nM",
+      "title": "Puella Magi Madoka Magica the Movie: Rebellion Re-Release Trailer (2027) | Jan 2, 3 and 6",
+      "name": "Puella Magi Madoka Magica the Movie: Rebellion",
+      "published": "2026-12-16T23:36:09+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
     {
       "id": "viLLC6Sp7Zk",
       "title": "Hurricanna Exclusive Trailer #1 (2027)",
@@ -98,34 +126,6 @@
       "title": "The Prestige 20th Anniversary Re-Release Trailer (2027)",
       "name": "The Prestige 20th Anniversary",
       "published": "2026-12-14T22:49:14+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "5az-H5MsC9I",
-      "title": "Witch on the Holy Night - Official English Dub Trailer (2027)",
-      "name": "Witch on the Holy Night",
-      "published": "2026-12-14T21:54:23+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "ed4-AofTUR0",
-      "title": "The Lord of the Rings: The Hunt for Gollum - Teaser Trailer",
-      "name": "The Lord of the Rings: The Hunt for Gollum",
-      "published": "2026-12-14T18:25:25+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "-sQD8nSLzCA",
-      "title": "Not Alone | Official Trailer",
-      "name": "Not Alone",
-      "published": "2026-12-14T17:42:13+00:00",
-      "channel": "Illumination"
-    },
-    {
-      "id": "IsdgGl1dTyY",
-      "title": "Wishful Thinking Trailer #1 (2027)",
-      "name": "Wishful Thinking",
-      "published": "2026-12-14T15:28:21+00:00",
       "channel": "Rotten Tomatoes Trailers"
     }
   ]
