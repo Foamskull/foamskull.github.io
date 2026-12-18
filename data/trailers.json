@@ -1,27 +1,55 @@
 {
-  "updated": "2026-12-17T18:07:28.929Z",
+  "updated": "2026-12-18T17:55:42.875Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
     {
-      "id": "uQguvJaG1B8",
-      "title": "Jumanji: Open World Final Trailer (2026)",
-      "name": "Jumanji: Open World",
-      "published": "2026-12-17T18:02:26+00:00",
+      "id": "sruhEr_-d-w",
+      "title": "Spaceballs: The New One Teaser - The Format Awakens (2027)",
+      "name": "Spaceballs: The New One",
+      "published": "2026-12-18T16:53:11+00:00",
       "channel": "Rotten Tomatoes Trailers"
     },
     {
-      "id": "kzzX7XtCIjA",
-      "title": "Play House Trailer #1 (2027)",
+      "id": "PzG8PpJNBls",
+      "title": "Cyberpunk: Night City Stories - Official Announcement Trailer | The Game Awards 2026",
+      "name": "Cyberpunk: Night City Stories",
+      "published": "2026-12-18T15:06:44+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "tGb88RISdds",
+      "title": "Relentless - Official Trailer (2027) Bren Foster, Amanda Righetti, Matt Passmore",
+      "name": "Relentless",
+      "published": "2026-12-17T23:54:55+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "XbqUxC_2zBI",
+      "title": "Play House - Official Trailer (2027) Will Harrison, Jessica Sula, Jordan Gonzalez",
       "name": "Play House",
-      "published": "2026-12-17T16:59:04+00:00",
+      "published": "2026-12-17T21:17:35+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "jAkGaruDb3Y",
+      "title": "Tangles - Official Trailer (2027) Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston",
+      "name": "Tangles",
+      "published": "2026-12-17T20:01:44+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "gty4k0h06iY",
+      "title": "The Third Parent Red Band Trailer #1 (2027)",
+      "name": "The Third Parent Red Band",
+      "published": "2026-12-17T18:42:34+00:00",
       "channel": "Rotten Tomatoes Trailers"
     },
     {
-      "id": "6rW1h0DgR6s",
-      "title": "Tangles Exclusive Trailer (2027)",
-      "name": "Tangles",
-      "published": "2026-12-17T15:00:05+00:00",
-      "channel": "Rotten Tomatoes Trailers"
+      "id": "i6KGqdfMUTs",
+      "title": "Jumanji: Open World - Official Final Trailer (2026) Dwayne Johnson, Jack Black, Kevin Hart",
+      "name": "Jumanji: Open World",
+      "published": "2026-12-17T18:06:19+00:00",
+      "channel": "IGN Movie Trailers"
     },
     {
       "id": "CIvp3s-a5nM",
@@ -73,11 +101,11 @@
       "channel": "IGN Movie Trailers"
     },
     {
-      "id": "bajz9GBpLYc",
-      "title": "Karōshi Trailer #2 (2027)",
+      "id": "_ZbNhTgRpII",
+      "title": "Karōshi (2027) Official Trailer #2 - Teo Yoo, Isabel May, Giancarlo Esposito and Cynthia Erivo",
       "name": "Karōshi",
-      "published": "2026-12-15T17:34:27+00:00",
-      "channel": "Rotten Tomatoes Trailers"
+      "published": "2026-12-15T17:00:05+00:00",
+      "channel": "Lionsgate Movies"
     },
     {
       "id": "Loe1t_BwObc",
@@ -99,34 +127,6 @@
       "name": "Clown",
       "published": "2026-12-15T17:00:02+00:00",
       "channel": "Lionsgate Movies"
-    },
-    {
-      "id": "moFRIy468zs",
-      "title": "Narnia: The Magician's Nephew Trailer #2 (2027)",
-      "name": "Narnia: The Magician's Nephew",
-      "published": "2026-12-15T14:43:22+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
-      "id": "DzH1lXSsA8Q",
-      "title": "Rogue Trooper - Exclusive Teaser Trailer (2027) Aneurin Barnard, Hayley Atwell",
-      "name": "Rogue Trooper",
-      "published": "2026-12-15T14:00:36+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "SAhwKKe6M98",
-      "title": "The Watcher Trailer #1 (2026)",
-      "name": "The Watcher",
-      "published": "2026-12-15T00:23:15+00:00",
-      "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "Yq1QnVJ2j8U",
-      "title": "The Prestige 20th Anniversary Re-Release Trailer (2027)",
-      "name": "The Prestige 20th Anniversary",
-      "published": "2026-12-14T22:49:14+00:00",
-      "channel": "Rotten Tomatoes Trailers"
     }
   ]
 }
