@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-18T17:55:42.875Z",
+  "updated": "2026-12-19T17:23:36.671Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
     {
-      "id": "sruhEr_-d-w",
-      "title": "Spaceballs: The New One Teaser - The Format Awakens (2027)",
+      "id": "fRGnQbTRqD4",
+      "title": "The Third Parent - Official Trailer (2027) Crispin Glover, Rob Lowe, Roselyn Sanchez",
+      "name": "The Third Parent",
+      "published": "2026-12-18T23:58:54+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "jo2rkuqhtw4",
+      "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
       "name": "Spaceballs: The New One",
-      "published": "2026-12-18T16:53:11+00:00",
-      "channel": "Rotten Tomatoes Trailers"
+      "published": "2026-12-18T20:05:25+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "xKb9ne7Em04",
+      "title": "Vindicta Trailer #1 (2027)",
+      "name": "Vindicta",
+      "published": "2026-12-18T19:45:15+00:00",
+      "channel": "Rotten Tomatoes Indie"
     },
     {
       "id": "PzG8PpJNBls",
@@ -112,20 +126,6 @@
       "title": "Clerks III (2022) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
       "name": "Clerks III",
       "published": "2026-12-15T17:00:04+00:00",
-      "channel": "Lionsgate Movies"
-    },
-    {
-      "id": "Z7kPfMIKknA",
-      "title": "Clerks II (2006) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
-      "name": "Clerks II",
-      "published": "2026-12-15T17:00:03+00:00",
-      "channel": "Lionsgate Movies"
-    },
-    {
-      "id": "O7aWeF-lLzQ",
-      "title": "Clown (2014) Official Trailer - Eli Roth, Laura Allen, Christian Distefano",
-      "name": "Clown",
-      "published": "2026-12-15T17:00:02+00:00",
       "channel": "Lionsgate Movies"
     }
   ]
