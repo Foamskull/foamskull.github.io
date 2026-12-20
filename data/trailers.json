@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:23:36.671Z",
+  "updated": "2026-12-20T17:32:27.367Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
     {
@@ -94,13 +94,6 @@
       "channel": "Paramount Pictures"
     },
     {
-      "id": "BEKopVzEijU",
-      "title": "Chiikawa the Movie: The Secret of Mermaid Island Teaser Trailer (2027)",
-      "name": "Chiikawa the Movie: The Secret of Mermaid Island",
-      "published": "2026-12-15T23:48:52+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
       "id": "ToFigwcDM1U",
       "title": "Run Amok Trailer #1 (2027)",
       "name": "Run Amok",
@@ -126,6 +119,13 @@
       "title": "Clerks III (2022) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
       "name": "Clerks III",
       "published": "2026-12-15T17:00:04+00:00",
+      "channel": "Lionsgate Movies"
+    },
+    {
+      "id": "Z7kPfMIKknA",
+      "title": "Clerks II (2006) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
+      "name": "Clerks II",
+      "published": "2026-12-15T17:00:03+00:00",
       "channel": "Lionsgate Movies"
     }
   ]
