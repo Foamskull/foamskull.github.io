@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-20T17:32:27.367Z",
+  "updated": "2026-12-21T21:20:43.457Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "-KelWuJHucc",
+      "title": "My Duchess Trailer #1 (2027)",
+      "name": "My Duchess",
+      "published": "2026-12-21T19:18:04+00:00",
+      "channel": "Rotten Tomatoes Indie"
+    },
+    {
+      "id": "ibdcI-8MyC4",
+      "title": "Not Alone - Official Final Trailer (2027) Timothée Chalamet, Selena Gomez, Diane Morgan",
+      "name": "Not Alone",
+      "published": "2026-12-21T18:54:15+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "rxPJ4zep5do",
+      "title": "The Exorcist: Martyrs - Official Trailer #2 (2027) Scarlett Johansson, Jacobi Jupe, Sasha Calle",
+      "name": "The Exorcist: Martyrs",
+      "published": "2026-12-21T18:19:11+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "fRGnQbTRqD4",
       "title": "The Third Parent - Official Trailer (2027) Crispin Glover, Rob Lowe, Roselyn Sanchez",
@@ -80,17 +101,17 @@
       "channel": "Rotten Tomatoes Trailers"
     },
     {
-      "id": "qxCeBBrjl20",
-      "title": "Mr. Irrelevant Final Trailer (2026)",
-      "name": "Mr. Irrelevant",
-      "published": "2026-12-16T16:07:43+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
       "id": "fCiF_x-sqk0",
       "title": "Watch the Final Trailer for #MrIrrelevantMovie, in theatres this Christmas Day. Get tickets now!",
       "name": "Watch the",
       "published": "2026-12-16T15:00:18+00:00",
+      "channel": "Paramount Pictures"
+    },
+    {
+      "id": "JekP9UleNaQ",
+      "title": "Mr. Irrelevant | Final Trailer (2026 Movie) - David Corenswet, Isabel May",
+      "name": "Mr. Irrelevant",
+      "published": "2026-12-16T15:00:11+00:00",
       "channel": "Paramount Pictures"
     },
     {
@@ -106,27 +127,6 @@
       "name": "The Young People",
       "published": "2026-12-15T18:32:34+00:00",
       "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "_ZbNhTgRpII",
-      "title": "Karōshi (2027) Official Trailer #2 - Teo Yoo, Isabel May, Giancarlo Esposito and Cynthia Erivo",
-      "name": "Karōshi",
-      "published": "2026-12-15T17:00:05+00:00",
-      "channel": "Lionsgate Movies"
-    },
-    {
-      "id": "Loe1t_BwObc",
-      "title": "Clerks III (2022) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
-      "name": "Clerks III",
-      "published": "2026-12-15T17:00:04+00:00",
-      "channel": "Lionsgate Movies"
-    },
-    {
-      "id": "Z7kPfMIKknA",
-      "title": "Clerks II (2006) Official Trailer - Kevin Smith, Jason Mewes, Rosario Dawson",
-      "name": "Clerks II",
-      "published": "2026-12-15T17:00:03+00:00",
-      "channel": "Lionsgate Movies"
     }
   ]
 }
