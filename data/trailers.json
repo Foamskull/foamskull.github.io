@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-21T21:20:43.457Z",
+  "updated": "2026-12-22T19:42:32.038Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "N6hTtK7ROmM",
+      "title": "The Legend of Zelda Trailer #1 (2027)",
+      "name": "The Legend of Zelda",
+      "published": "2026-12-22T14:51:59+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "FdXnNdqlsII",
+      "title": "The Legend of Zelda Movie - Official Trailer (2027)",
+      "name": "The Legend of Zelda Movie",
+      "published": "2026-12-22T14:22:54+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "jRRqpCtuB_Y",
+      "title": "The Wanted Man - Official Trailer (2027) Hugh Laurie",
+      "name": "The Wanted Man",
+      "published": "2026-12-21T23:19:04+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "rCKYFENlZ-Y",
+      "title": "Campeon Gabacho - Official Trailer (2027) Juan Daniel García Treviño, Rosario Dawson",
+      "name": "Campeon Gabacho",
+      "published": "2026-12-21T23:17:07+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "-KelWuJHucc",
       "title": "My Duchess Trailer #1 (2027)",
@@ -94,39 +122,11 @@
       "channel": "Rotten Tomatoes Trailers"
     },
     {
-      "id": "viLLC6Sp7Zk",
-      "title": "Hurricanna Exclusive Trailer #1 (2027)",
-      "name": "Hurricanna",
-      "published": "2026-12-16T20:30:36+00:00",
-      "channel": "Rotten Tomatoes Trailers"
-    },
-    {
       "id": "fCiF_x-sqk0",
       "title": "Watch the Final Trailer for #MrIrrelevantMovie, in theatres this Christmas Day. Get tickets now!",
       "name": "Watch the",
       "published": "2026-12-16T15:00:18+00:00",
       "channel": "Paramount Pictures"
-    },
-    {
-      "id": "JekP9UleNaQ",
-      "title": "Mr. Irrelevant | Final Trailer (2026 Movie) - David Corenswet, Isabel May",
-      "name": "Mr. Irrelevant",
-      "published": "2026-12-16T15:00:11+00:00",
-      "channel": "Paramount Pictures"
-    },
-    {
-      "id": "ToFigwcDM1U",
-      "title": "Run Amok Trailer #1 (2027)",
-      "name": "Run Amok",
-      "published": "2026-12-15T22:56:31+00:00",
-      "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "hq5Naqz35dY",
-      "title": "The Young People - Official Teaser Trailer",
-      "name": "The Young People",
-      "published": "2026-12-15T18:32:34+00:00",
-      "channel": "IGN Movie Trailers"
     }
   ]
 }
