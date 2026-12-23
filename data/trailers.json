@@ -1,7 +1,42 @@
 {
-  "updated": "2026-12-22T19:42:32.038Z",
+  "updated": "2026-12-23T19:22:43.797Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "wMfYjvxncDw",
+      "title": "Anything But Ghosts - Official Trailer (2027) Curry Barker, Aaron Paul, Bryce Dallas Howard",
+      "name": "Anything But Ghosts",
+      "published": "2026-12-23T18:39:11+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "iM-EHugE1PU",
+      "title": "Moonstruck 40th Anniversary 4K Re-Release Trailer (2027)",
+      "name": "Moonstruck 40th Anniversary 4K",
+      "published": "2026-12-23T16:00:28+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "W0NI-7Pcq2g",
+      "title": "Maiden Blood - Official Trailer (2027)",
+      "name": "Maiden Blood",
+      "published": "2026-12-23T02:00:18+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "5cL6g5tTTcg",
+      "title": "Digimon: World's Best Picks - Official Commemorative Trailer",
+      "name": "Digimon: World's Best Picks",
+      "published": "2026-12-22T20:03:41+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "ijUqV3IeSv0",
+      "title": "Digimon Crest Azul - Official Teaser Trailer (2027)",
+      "name": "Digimon Crest Azul",
+      "published": "2026-12-22T19:41:14+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "N6hTtK7ROmM",
       "title": "The Legend of Zelda Trailer #1 (2027)",
@@ -59,13 +94,6 @@
       "channel": "IGN Movie Trailers"
     },
     {
-      "id": "jo2rkuqhtw4",
-      "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
-      "name": "Spaceballs: The New One",
-      "published": "2026-12-18T20:05:25+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
       "id": "xKb9ne7Em04",
       "title": "Vindicta Trailer #1 (2027)",
       "name": "Vindicta",
@@ -73,60 +101,32 @@
       "channel": "Rotten Tomatoes Indie"
     },
     {
-      "id": "PzG8PpJNBls",
-      "title": "Cyberpunk: Night City Stories - Official Announcement Trailer | The Game Awards 2026",
-      "name": "Cyberpunk: Night City Stories",
-      "published": "2026-12-18T15:06:44+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "tGb88RISdds",
-      "title": "Relentless - Official Trailer (2027) Bren Foster, Amanda Righetti, Matt Passmore",
-      "name": "Relentless",
-      "published": "2026-12-17T23:54:55+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "XbqUxC_2zBI",
-      "title": "Play House - Official Trailer (2027) Will Harrison, Jessica Sula, Jordan Gonzalez",
-      "name": "Play House",
-      "published": "2026-12-17T21:17:35+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "jAkGaruDb3Y",
-      "title": "Tangles - Official Trailer (2027) Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston",
-      "name": "Tangles",
-      "published": "2026-12-17T20:01:44+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "gty4k0h06iY",
-      "title": "The Third Parent Red Band Trailer #1 (2027)",
-      "name": "The Third Parent Red Band",
-      "published": "2026-12-17T18:42:34+00:00",
+      "id": "sruhEr_-d-w",
+      "title": "Spaceballs: The New One Teaser - The Format Awakens (2027)",
+      "name": "Spaceballs: The New One",
+      "published": "2026-12-18T16:53:11+00:00",
       "channel": "Rotten Tomatoes Trailers"
     },
     {
-      "id": "i6KGqdfMUTs",
-      "title": "Jumanji: Open World - Official Final Trailer (2026) Dwayne Johnson, Jack Black, Kevin Hart",
-      "name": "Jumanji: Open World",
-      "published": "2026-12-17T18:06:19+00:00",
-      "channel": "IGN Movie Trailers"
+      "id": "SLiWA0DIMQw",
+      "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+      "name": "JUMANJI: OPEN WORLD",
+      "published": "2026-12-17T17:10:38+00:00",
+      "channel": "Sony Pictures"
     },
     {
-      "id": "CIvp3s-a5nM",
-      "title": "Puella Magi Madoka Magica the Movie: Rebellion Re-Release Trailer (2027) | Jan 2, 3 and 6",
-      "name": "Puella Magi Madoka Magica the Movie: Rebellion",
-      "published": "2026-12-16T23:36:09+00:00",
-      "channel": "Rotten Tomatoes Trailers"
+      "id": "UYVF-4ZTXFw",
+      "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
+      "name": "PLAY HOUSE",
+      "published": "2026-12-17T16:00:01+00:00",
+      "channel": "Focus Features"
     },
     {
-      "id": "fCiF_x-sqk0",
-      "title": "Watch the Final Trailer for #MrIrrelevantMovie, in theatres this Christmas Day. Get tickets now!",
-      "name": "Watch the",
-      "published": "2026-12-16T15:00:18+00:00",
-      "channel": "Paramount Pictures"
+      "id": "ToFigwcDM1U",
+      "title": "Run Amok Trailer #1 (2027)",
+      "name": "Run Amok",
+      "published": "2026-12-15T22:56:31+00:00",
+      "channel": "Rotten Tomatoes Indie"
     }
   ]
 }
