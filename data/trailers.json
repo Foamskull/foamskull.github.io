@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-25T19:05:57.905Z",
+  "updated": "2026-12-26T17:52:22.249Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "Xvlk1BsCrZc",
+      "title": "Villains - Exclusive Trailer (2027) Craig Fairbrass",
+      "name": "Villains",
+      "published": "2026-12-26T16:00:26+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "hE-9AYxq7Jk",
+      "title": "Gundam RG XARX-ZERO - Official Characters and Mobile Suits Trailer (2027)",
+      "name": "Gundam RG XARX-ZERO",
+      "published": "2026-12-26T13:30:06+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "wMfYjvxncDw",
       "title": "Anything But Ghosts - Official Trailer (2027) Curry Barker, Aaron Paul, Bryce Dallas Howard",
@@ -80,18 +94,11 @@
       "channel": "IGN Movie Trailers"
     },
     {
-      "id": "rxPJ4zep5do",
-      "title": "The Exorcist: Martyrs - Official Trailer #2 (2027) Scarlett Johansson, Jacobi Jupe, Sasha Calle",
+      "id": "ru6fXSib6Ws",
+      "title": "The Exorcist: Martyrs Trailer #2 (2027)",
       "name": "The Exorcist: Martyrs",
-      "published": "2026-12-21T18:19:11+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
-      "id": "fRGnQbTRqD4",
-      "title": "The Third Parent - Official Trailer (2027) Crispin Glover, Rob Lowe, Roselyn Sanchez",
-      "name": "The Third Parent",
-      "published": "2026-12-18T23:58:54+00:00",
-      "channel": "IGN Movie Trailers"
+      "published": "2026-12-21T16:31:53+00:00",
+      "channel": "Rotten Tomatoes Trailers"
     },
     {
       "id": "xKb9ne7Em04",
@@ -120,13 +127,6 @@
       "name": "PLAY HOUSE",
       "published": "2026-12-17T16:00:01+00:00",
       "channel": "Focus Features"
-    },
-    {
-      "id": "ToFigwcDM1U",
-      "title": "Run Amok Trailer #1 (2027)",
-      "name": "Run Amok",
-      "published": "2026-12-15T22:56:31+00:00",
-      "channel": "Rotten Tomatoes Indie"
     }
   ]
 }
