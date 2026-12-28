@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-27T18:16:31.493Z",
+  "updated": "2026-12-28T23:04:31.359Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "gmBqVcVQsmg",
+      "title": "Wolf Cre3k - Official Teaser Trailer (2027) Stacy Clausen, Laura Gordon, John Jarratt",
+      "name": "Wolf Cre3k",
+      "published": "2026-12-28T19:02:46+00:00",
+      "channel": "IGN Movie Trailers"
+    },
+    {
+      "id": "TBHRJtlO4mM",
+      "title": "Oswald - Official Trailer (2027) Ravi Cabot-Conyers, Mykal-Michelle Harris, Ryder Allen",
+      "name": "Oswald",
+      "published": "2026-12-28T15:19:54+00:00",
+      "channel": "IGN Movie Trailers"
+    },
     {
       "id": "Xvlk1BsCrZc",
       "title": "Villains - Exclusive Trailer (2027) Craig Fairbrass",
@@ -73,13 +87,6 @@
       "channel": "IGN Movie Trailers"
     },
     {
-      "id": "rCKYFENlZ-Y",
-      "title": "Campeon Gabacho - Official Trailer (2027) Juan Daniel García Treviño, Rosario Dawson",
-      "name": "Campeon Gabacho",
-      "published": "2026-12-21T23:17:07+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
       "id": "-KelWuJHucc",
       "title": "My Duchess Trailer #1 (2027)",
       "name": "My Duchess",
@@ -87,17 +94,17 @@
       "channel": "Rotten Tomatoes Indie"
     },
     {
-      "id": "ibdcI-8MyC4",
-      "title": "Not Alone - Official Final Trailer (2027) Timothée Chalamet, Selena Gomez, Diane Morgan",
-      "name": "Not Alone",
-      "published": "2026-12-21T18:54:15+00:00",
-      "channel": "IGN Movie Trailers"
-    },
-    {
       "id": "ru6fXSib6Ws",
       "title": "The Exorcist: Martyrs Trailer #2 (2027)",
       "name": "The Exorcist: Martyrs",
       "published": "2026-12-21T16:31:53+00:00",
+      "channel": "Rotten Tomatoes Trailers"
+    },
+    {
+      "id": "w4bKolse7J8",
+      "title": "Not Alone Final Trailer (2027)",
+      "name": "Not Alone",
+      "published": "2026-12-21T15:49:31+00:00",
       "channel": "Rotten Tomatoes Trailers"
     },
     {
@@ -120,13 +127,6 @@
       "name": "JUMANJI: OPEN WORLD",
       "published": "2026-12-17T17:10:38+00:00",
       "channel": "Sony Pictures"
-    },
-    {
-      "id": "UYVF-4ZTXFw",
-      "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
-      "name": "PLAY HOUSE",
-      "published": "2026-12-17T16:00:01+00:00",
-      "channel": "Focus Features"
     }
   ]
 }
