@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-28T23:04:31.359Z",
+  "updated": "2026-12-29T20:31:51.818Z",
   "source": "YouTube RSS from film studios, IGN Movie Trailers, and Rotten Tomatoes Trailers",
   "trailers": [
+    {
+      "id": "CvsGKNSUkGc",
+      "title": "Ode to My Father 2 Trailer #1 (2027)",
+      "name": "Ode to My Father 2",
+      "published": "2026-12-29T19:58:18+00:00",
+      "channel": "Rotten Tomatoes Indie"
+    },
     {
       "id": "gmBqVcVQsmg",
       "title": "Wolf Cre3k - Official Teaser Trailer (2027) Stacy Clausen, Laura Gordon, John Jarratt",
@@ -113,13 +120,6 @@
       "name": "Vindicta",
       "published": "2026-12-18T19:45:15+00:00",
       "channel": "Rotten Tomatoes Indie"
-    },
-    {
-      "id": "sruhEr_-d-w",
-      "title": "Spaceballs: The New One Teaser - The Format Awakens (2027)",
-      "name": "Spaceballs: The New One",
-      "published": "2026-12-18T16:53:11+00:00",
-      "channel": "Rotten Tomatoes Trailers"
     },
     {
       "id": "SLiWA0DIMQw",
